@@ -20,7 +20,7 @@ Ainda não - essa, na verdade, é a primeira vez que eu faço um projeto nesse n
 
 ### Como posso contribuir?
 
-Sim! (por favor!!!) Sugestões, ideias e contribuições relacionadas ao projeto são bem-vindas.
+Você pode contribuir com sugestões, e ideias relacionadas ao projeto. Tudo isso é muito bem vindo. (por favor me ajuda... eu não vou... a-aguentar compilar um repositório inteiro... ✌️😭 ) 
 
 Por questões de segurança e privacidade, não disponibilizarei contatos pessoais em redes sociais (EX.: Discord, Whatsapp, etc.). Entretanto, meu e-mail otavio13bc@gmail.com está disponível para o envio de sugestões.
 
