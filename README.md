@@ -38,3 +38,8 @@ Provavelmente farei uma versão modificada do executável do Ship of Harkinian, 
 ### Para de larpar, irmão. Deixa esse README mais sério.
 
 Nah, quero manter o README mais DESCONTRAÍDO, eu vou tomar um rumo sério no projeto, mas isso não quer dizer que eu não vou ser um LARPER, não?
+
+
+### Projeto Base utilizado
+
+Eu estou usando o projeto [Ship of Harkinian](https://github.com/HarbourMasters/Shipwright) como base, é um projeto muito legal e recomendo que quem não conhece veja como é. Inclusive, se você só quer jogar Ocarina of Time da melhor forma sem precisar gastar dinheiro com o Remake de Shitch 2, essa é uma das melhores alternativas. Tem como por 60FPS, câmera livre em 360°, dá pra por texturas 4k, tradução PT-BR, e além desse meu projeto, o Ship of Harkinian tem vários mods famosos. Dá uma verificada no projeto original, vai por mim.
