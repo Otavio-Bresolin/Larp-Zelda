@@ -10,27 +10,31 @@ Este é um projeto independente, desenvolvido por um fã e sem qualquer vínculo
 
 Nesse projeto, usarei os assets originais do Ocarina of Time, além de alguns elementos visuais selecionados de Majora's Mask.
 
-A HUD será inteiramente baseada na original do Ocarina of Time, porém deixando a animação de abertura mais rápida, como no Majora's Mask. (tem uma função que faz isso no Ship of Harkinian)
+A HUD será inteiramente baseada na original do Ocarina of Time, porém com a animação de abertura mais rápida, igual o Majora's Mask. (tem uma função que faz isso no Ship of Harkinian)
 
 
 ### o projeto já possui uma DEMO ou algo assim?
 
-Ainda não - essa, na verdade, é a primeira vez que eu faço um projeto nesse nível. E infelizmente, vai demorar muito, pois vou aprender C ou C++ enquanto faço todo o projeto. O máximo que eu já fiz foi em novembro de 2026, era um RPG em CLI desenvolvido em Python, que não chegou a ser publicado.
+Ainda não - essa, na verdade, é a primeira vez que eu faço um projeto nesse nível. E infelizmente, o desenvolvimento vai demorar muito, pois vou aprender C ou C++ enquanto faço tudo, sem IA, no máximo tutoriais. O máximo que eu já fiz foi em novembro de 2026, era um RPG em CLI desenvolvido em Python, que não chegou a ser publicado.
 
 
-### posso te ajudar?
+### Como posso contribuir?
 
 Sim! (por favor!!!) Sugestões, ideias e contribuições relacionadas ao projeto são bem-vindas.
 
 Por questões de segurança e privacidade, não disponibilizarei contatos pessoais em redes sociais (EX.: Discord, Whatsapp, etc.). Entretanto, meu e-mail otavio13bc@gmail.com está disponível para o envio de sugestões.
 
-### vai ter larp?
+### Vai ter larp?
 
-Talvez não. Isso é só um nome provisório, quero tomar um rumo sério neste projeto. Mas caso venha a perder a seriedade em algum momento, provavelmente sim.
-
-
+Talvez não. Esse é apenas um nome provisório, pois pretendo levar o projeto a sério. Porém, caso ele acabe tomando um rumo mais descontraído no futuro, provavelmente sim. (LARPING... LARPING... )
 
 
-### você vai lançar para quais plataformas?
+### Você vai lançar para quais plataformas?
 
-Estou planejando em lançar para Linux, MacOS e Windows, mas a versão para Linux está como prioridade, pois o projeto está sendo desenvolvido no Linux Mint Cinnamon.
+Planejo lançar para Linux, macOS e Windows, mas a versão para Linux é a prioridade, já que o projeto está sendo desenvolvido no Linux Mint Cinnamon.
+
+Provavelmente farei uma versão modificada do executável do Ship of Harkinian, onde você precisará fornecer sua própria ROM do jogo original (aí seria uma "Decomp Hack", "SoH Fork", sei lá...?). Mas caso essa gambiarra não funcione, distribuirei a Hack no formato .o2r — assim, bastará ter o Ship of Harkinian já instalado e colocar o arquivo na pasta de mods (nesse caso é só um Mod mesmo... ).
+
+### Para de larpar, irmão. Deixa esse README mais sério.
+
+Nah, quero manter o README mais DESCONTRAÍDO, eu vou tomar um rumo sério no projeto, mas isso não quer dizer que eu não vou ser um LARPER, não?
